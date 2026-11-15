@@ -1,7 +1,7 @@
 ---
 name: 'GAYDOLCH TKL EC'
 description: 'Case TKL in 3D cho PCB Sensy Seal80 Topre EC: render case, plate cắt laser, tạ trong 3mm, mua thêm daughterboard USB-C và dây JST vì PCB mua extra không kèm theo.'
-image: '/static/gaydolch-tkl-3d/render-goc-nghieng.webp'
+image: '/static/gaydolch-tkl-3d/thanh-pham-nhin-tu-tren.webp'
 routeSlug: 'gaydolch-tkl-3d'
 tags: ['build-log', 'topre', 'ec', 'seal80', 'print-3d', 'tkl']
 keywords:
@@ -14,7 +14,7 @@ keywords:
     'seal80 dolch'
   ]
 startDate: '2026-10-23'
-status: 'In Progress'
+status: 'Completed'
 sections:
   - title: 'Linh kiện'
     type: 'list'
@@ -25,7 +25,7 @@ sections:
       - 'Bộ lòng Topre bóc từ Realforce R2 beige (space 6.25u)'
       - 'Plate cắt laser (có file DXF trong bài)'
       - 'Tạ trong dày 3mm'
-      - 'Case in 3D (đang chờ in)'
+      - 'Case in 3D'
   - title: 'Mục tiêu'
     type: 'list'
     items:
@@ -47,17 +47,21 @@ import Callout from '@/components/callout.astro'
 import ContentFigure from '@/components/mdx/content-figure.astro'
 import DataTable from '@/components/mdx/data-table.astro'
 
-Project này là một case TKL in 3D cho PCB **Sensy Seal80 Topre EC**. Hiện tôi mới xong phần render, plate và tạ. Case đang chờ in 3D.
+Project này là một case TKL in 3D cho PCB **Sensy Seal80 Topre EC**, lòng Topre bóc từ một con Realforce R2 beige.
+
+<ContentFigure
+	src="/static/gaydolch-tkl-3d/thanh-pham-nhin-tu-tren.webp"
+	alt="GAYDOLCH TKL EC hoàn thiện với case in 3D màu nâu và keycap trắng xám"
+	caption="GAYDOLCH TKL EC sau khi lắp xong."
+/>
+
+Bản render trước khi in:
 
 <ContentFigure
 	src="/static/gaydolch-tkl-3d/render-goc-nghieng.webp"
 	alt="Render case GAYDOLCH TKL EC màu nâu nhìn nghiêng"
 	caption="Render case GAYDOLCH TKL EC."
 />
-
-<Callout variant="note" title="Project đang làm dở">
-	Bài này sẽ được cập nhật khi có case in 3D trên tay và lắp xong.
-</Callout>
 
 ## 1. PCB Sensy Seal80 Topre EC
 
@@ -281,9 +285,219 @@ Lòng case tôi vẽ **siêu rộng**. Cùng nguyên lý cái trống ở mục 
 	caption="Render mặt đáy (trái) và bên trong case (phải)."
 />
 
-## 5. Việc còn lại
+## 5. Case in 3D
 
-- Vệ sinh con Realforce R2 beige.
-- Nhận case in 3D, cấy ốc và thử fit PCB, plate, tạ.
-- Lắp bộ lòng Topre.
-- Sound test.
+Case in xong gồm top case và bottom case. Top case có một ô vuông ở giữa để gắn badge.
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/top-case-chua-gan-badge.webp',
+			alt: 'Top case in 3D màu nâu với ô vuông trống để gắn badge'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/top-case-da-gan-badge.webp',
+			alt: 'Top case in 3D đã gắn badge hình mèo'
+		}
+	]}
+	caption="Top case trước (trái) và sau khi gắn badge (phải)."
+/>
+
+Tạ trong 3mm bắt vào bottom case:
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/bottom-case-gan-ta.webp',
+			alt: 'Bottom case in 3D với tạ trong bắt ốc ở giữa'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/bottom-case-gan-ta-nhin-ngang.webp',
+			alt: 'Cầm bottom case nhìn ngang, thấy tạ nằm trong lòng case'
+		}
+	]}
+	caption="Bottom case đã bắt tạ trong."
+/>
+
+### 5.1. Thử fit plate
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/thu-fit-plate-top-case-2.webp',
+			alt: 'Plate đặt vào top case, nhìn từ mặt dưới'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/thu-fit-plate-top-case-3.webp',
+			alt: 'Plate trong top case, nhìn nghiêng'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/plate-trong-bottom-case.webp',
+			alt: 'Plate đặt trong bottom case'
+		}
+	]}
+	columns={3}
+	caption="Thử fit plate với top case và bottom case."
+/>
+
+### 5.2. DTB bị lệch
+
+Lúc lắp DTB vào case, tôi đo thì thấy vị trí DTB bị lệch so với lỗ cổng USB-C, nên phải dán keo nến để giữ nó đúng chỗ.
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/dtb-lech-dan-keo-nen-2.webp',
+			alt: 'DTB USB-C trong case, nhìn gần vị trí cổng'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/dtb-lech-dan-keo-nen-1.webp',
+			alt: 'DTB USB-C đặt vào hốc trong case, dây JST nối sang PCB'
+		}
+	]}
+	caption="DTB trong case trước khi dán keo nến."
+/>
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/cong-usb-c-mat-sau.webp',
+			alt: 'Cổng USB-C ở mặt sau case in 3D'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/cam-day-mat-sau.webp',
+			alt: 'Cắm dây vào cổng USB-C ở mặt sau case'
+		}
+	]}
+	caption="Cổng USB-C ở mặt sau case (trái) và lúc cắm dây (phải)."
+/>
+
+## 6. Lắp ráp
+
+Lòng Topre bóc từ con Realforce R2 beige ở mục 1.3:
+
+<ContentFigure
+	src="/static/gaydolch-tkl-3d/boc-long-realforce-r2-beige.webp"
+	alt="Realforce R2 beige đã tháo bộ lòng, dome sheet đặt phía trước"
+	caption="Dome sheet bóc ra từ Realforce R2 beige."
+/>
+
+<ContentFigure
+	src="/static/gaydolch-tkl-3d/dome-va-lo-xo.webp"
+	alt="Dome sheet và lò xo xếp trên PCB, cạnh stab"
+	caption="Dome và lò xo xếp lên PCB."
+/>
+
+Sau đó lắp housing và slider lên plate:
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/lap-housing-slider-1.webp',
+			alt: 'Housing và slider lắp lên plate trong case, nhìn từ trên xuống'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/lap-housing-slider-2.webp',
+			alt: 'Housing và slider lắp lên plate, nửa bên phải'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/lap-housing-slider-3.webp',
+			alt: 'Housing và slider lắp lên plate, nửa bên trái'
+		}
+	]}
+	columns={3}
+	caption="Lắp housing và slider lên plate."
+/>
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/lap-xong-chua-keycap-1.webp',
+			alt: 'Bàn phím lắp xong, chưa có keycap, đặt cạnh Realforce R2 beige'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/lap-xong-chua-keycap-2.webp',
+			alt: 'Bàn phím lắp xong, chưa có keycap, góc chụp thứ hai'
+		}
+	]}
+	caption="Lắp xong, chưa có keycap."
+/>
+
+## 7. Thành phẩm
+
+Lắp keycap xong, cả bàn phím nặng **1738,1g**.
+
+<ContentFigure
+	src="/static/gaydolch-tkl-3d/can-nang-thanh-pham.webp"
+	alt="GAYDOLCH TKL EC đặt trên cân, cân hiện 1738,1g"
+	caption="Cân nặng sau khi lắp keycap: 1738,1g."
+/>
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/gaydolch-tkl-3d/thanh-pham-tren-ban.webp',
+			alt: 'GAYDOLCH TKL EC đặt trên bàn, phía sau là loa gỗ'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/thanh-pham-goc-nghieng-trai.webp',
+			alt: 'GAYDOLCH TKL EC nhìn nghiêng từ bên trái'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/thanh-pham-goc-nghieng-phai.webp',
+			alt: 'GAYDOLCH TKL EC nhìn nghiêng từ bên phải'
+		},
+		{
+			src: '/static/gaydolch-tkl-3d/thanh-pham-can-canh-cum-phim-phai.webp',
+			alt: 'Cận cảnh cụm phím bên phải của GAYDOLCH TKL EC'
+		}
+	]}
+	columns={2}
+	caption="Một số góc chụp sau khi lắp xong."
+/>
+
+## 8. Sound test
+
+Cấu hình lúc sound test:
+
+<DataTable
+	headers={['Thành phần', 'Cấu hình']}
+	rows={[
+		['Slider', 'Unsilenced'],
+		['Plate', 'SS 1.2mm'],
+		['Dome', '45g OEM'],
+		['Keycap', 'Realforce R2 Beige']
+	]}
+/>
+
+<figure>
+	<video
+		controls
+		playsinline
+		preload="metadata"
+		class="mx-auto rounded-lg border"
+	>
+		<source
+			src={`${import.meta.env.BASE_URL}static/gaydolch-tkl-3d/sound-test-unsilenced.mp4`}
+			type="video/mp4"
+		/>
+		Trình duyệt của bạn không hỗ trợ video HTML5.
+	</video>
+	<figcaption>Sound test với slider unsilenced.</figcaption>
+</figure>
+
+<figure>
+	<video
+		controls
+		playsinline
+		preload="metadata"
+		class="mx-auto rounded-lg border"
+	>
+		<source
+			src={`${import.meta.env.BASE_URL}static/gaydolch-tkl-3d/sound-test-slider-tim-silenced.mp4`}
+			type="video/mp4"
+		/>
+		Trình duyệt của bạn không hỗ trợ video HTML5.
+	</video>
+	<figcaption>Sound test khi thử với slider tím silenced.</figcaption>
+</figure>
