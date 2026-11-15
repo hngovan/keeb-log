@@ -59,8 +59,8 @@ export async function getAllProjects(): Promise<CollectionEntry<'projects'>[]> {
 				PROJECT_STATUS.indexOf(statusA) - PROJECT_STATUS.indexOf(statusB)
 			if (statusComparison !== 0) return statusComparison
 
-			const dateA = a.data.startDate?.getTime() || 0
-			const dateB = b.data.startDate?.getTime() || 0
+			const dateA = (a.data.endDate ?? a.data.startDate)?.getTime() || 0
+			const dateB = (b.data.endDate ?? b.data.startDate)?.getTime() || 0
 			return dateB - dateA
 		})
 }

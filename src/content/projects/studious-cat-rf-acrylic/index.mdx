@@ -1,0 +1,262 @@
+---
+name: 'Studious Cat RF acrylic'
+description: 'Bản final CNC acrylic của case Realforce TKL in 3D: case acrylic mờ, đáy khắc hình mèo, lắp lòng Realforce R1 và R2, kèm sound test.'
+image: '/static/studious-cat-rf-acrylic/thanh-pham-chinh-dien.webp'
+routeSlug: 'studious-cat-rf-acrylic'
+tags: ['build-log', 'realforce', 'topre', 'acrylic', 'cnc', 'tkl']
+keywords:
+  [
+    'studious cat rf acrylic',
+    'realforce acrylic case',
+    'case acrylic realforce tkl',
+    'realforce r1 acrylic',
+    'realforce r2 acrylic',
+    'case cnc realforce'
+  ]
+startDate: '2026-08-21'
+endDate: '2026-11-15'
+status: 'Completed'
+sections:
+  - title: 'Linh kiện'
+    type: 'list'
+    items:
+      - 'Case acrylic mờ CNC, đáy khắc hình mèo'
+      - 'Bộ lòng Realforce R1 hoặc R2'
+      - 'Daughterboard USB-C đặt trong hốc acrylic'
+      - 'Bottom nhôm CNC (bản update)'
+  - title: 'Liên kết'
+    type: 'links'
+    items:
+      - name: 'Project Realforce TKL in 3D'
+        url: 'https://hngovan.github.io/project/realforce-tkl-3d/'
+      - name: 'Maker: Facebook Lê Hạ Thư'
+        url: 'https://www.facebook.com/hathu.le.526438/'
+      - name: 'Album R1 87U trong case acrylic'
+        url: 'https://hngovan.github.io/gallery/realforce-r1-87u-case-acrylic/'
+---
+
+import ContentFigure from '@/components/mdx/content-figure.astro'
+import DataTable from '@/components/mdx/data-table.astro'
+
+Đây là bản final của case trong project [Realforce TKL in 3D](/project/realforce-tkl-3d). Tôi nhờ lại maker làm case đó, lần này làm bằng acrylic CNC thay vì in 3D.
+
+<ContentFigure
+	src="/static/studious-cat-rf-acrylic/thanh-pham-chinh-dien.webp"
+	alt="Realforce trong case acrylic mờ với keycap xanh xám và Esc đỏ"
+	caption="Studious Cat RF acrylic sau khi lắp xong."
+/>
+
+## 1. Case acrylic
+
+Case làm bằng acrylic mờ. Tấm đáy khắc hình con mèo, cổng USB-C nằm ở mặt sau.
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/tam-day-khac-meo.webp',
+			alt: 'Tấm đáy acrylic mờ khắc hình con mèo'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/cong-usb-c-mat-sau.webp',
+			alt: 'Cổng USB-C ở mặt sau case acrylic'
+		}
+	]}
+	caption="Tấm đáy khắc hình mèo (trái) và cổng USB-C ở mặt sau (phải)."
+/>
+
+## 2. Lắp lòng
+
+### 2.1. Realforce R2
+
+Như trong ảnh, vị trí bắt ốc của R2 bị lệch: khi dùng ốc nón thì ốc chỉ ăn vào mấu một chút.
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r2-goc-1.webp',
+			alt: 'Ốc bắt PCB Realforce R2 vào tai acrylic ở góc case'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r2-goc-2.webp',
+			alt: 'Ốc bắt PCB Realforce R2 vào case ở cạnh có rãnh khuyết'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r2-goc-4.webp',
+			alt: 'Ốc bắt PCB Realforce R2 ở góc gần cổng JST'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r2-goc-3.webp',
+			alt: 'Ốc bắt PCB Realforce R2 cạnh hốc gắn daughterboard'
+		}
+	]}
+	caption="Bắt ốc PCB R2 vào case acrylic."
+/>
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/pcb-r2-trong-case.webp',
+			alt: 'PCB Realforce R2 đặt trong case acrylic, nhìn từ trên'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/pcb-r2-trong-case-nhin-nghieng.webp',
+			alt: 'PCB Realforce R2 trong case acrylic nhìn nghiêng'
+		}
+	]}
+	caption="PCB R2 trong case, nhìn từ trên (trái) và nhìn nghiêng (phải)."
+/>
+
+<ContentFigure
+	src="/static/studious-cat-rf-acrylic/hoc-dtb-trong-case.webp"
+	alt="Hốc gắn daughterboard trong case acrylic, chưa lắp DTB"
+	caption="Hốc gắn DTB khi chưa lắp."
+/>
+
+### 2.2. Realforce R1
+
+Với R1 thì ốc ở bên dưới bắt vào vừa khít:
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r1-nua-tren.webp',
+			alt: 'PCB Realforce R1 đã bắt ốc vào case acrylic, nửa có DTB và nhãn Topre'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/bat-oc-r1-nua-duoi.webp',
+			alt: 'PCB Realforce R1 đã bắt ốc vào case acrylic, nửa còn lại'
+		}
+	]}
+	caption="PCB R1 sau khi bắt ốc vào case."
+/>
+
+Dây JST nối PCB với DTB là dây tôi tự làm. Cách làm tôi đã ghi chi tiết ở mục 2 của project [Realforce TKL in 3D](/project/realforce-tkl-3d).
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/day-jst-noi-dtb.webp',
+			alt: 'Cầm sợi dây JST ngắn dùng để nối PCB với DTB'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/dtb-trong-hoc-acrylic.webp',
+			alt: 'Daughterboard USB-C bắt trong hốc acrylic'
+		}
+	]}
+	caption="Dây JST nối DTB (trái) và DTB bắt trong hốc acrylic (phải)."
+/>
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/pcb-r1-trong-case.webp',
+			alt: 'PCB Realforce R1 đặt trong case acrylic, nối dây sang DTB'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/pcb-r1-noi-dtb.webp',
+			alt: 'Cận cảnh dây nối từ PCB Realforce R1 sang DTB trong case'
+		}
+	]}
+	caption="PCB R1 trong case (trái) và dây nối sang DTB (phải)."
+/>
+
+## 3. Thành phẩm
+
+<ContentFigure
+	images={[
+		{
+			src: '/static/studious-cat-rf-acrylic/thanh-pham-goc-nghieng-trai.webp',
+			alt: 'Case acrylic với keycap xanh xám, nhìn nghiêng từ bên trái'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/thanh-pham-goc-nghieng-phai.webp',
+			alt: 'Case acrylic với keycap xanh xám, nhìn nghiêng từ bên phải'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/thanh-pham-nhin-ngang.webp',
+			alt: 'Case acrylic nhìn ngang từ cạnh trái'
+		},
+		{
+			src: '/static/studious-cat-rf-acrylic/keycap-trang-trong-case.webp',
+			alt: 'Case acrylic lắp keycap trắng xám'
+		}
+	]}
+	caption="Một số góc chụp sau khi lắp xong."
+/>
+
+Thêm ảnh con R1 87U với keycap đen trong case này ở album [Realforce R1 87U trong case acrylic](/gallery/realforce-r1-87u-case-acrylic).
+
+## 4. Update: bottom nhôm
+
+Sau đó tôi chạy CNC thêm một tấm bottom bằng nhôm để case nặng đầm hơn và âm hay hơn.
+
+<ContentFigure
+	src="/static/studious-cat-rf-acrylic/bottom-nhom-do.webp"
+	alt="Mặt đáy case với tấm bottom nhôm màu đỏ và 4 chân cao su"
+	caption="Bottom nhôm CNC màu đỏ."
+/>
+
+## 5. Sound test
+
+Bản sound test đã edit trên [YouTube](https://youtu.be/S7s4qP5Vp4w):
+
+<figure>
+	<div class="aspect-video overflow-hidden rounded-lg border">
+		<iframe
+			src="https://www.youtube.com/embed/S7s4qP5Vp4w"
+			title="Sound test Studious Cat RF acrylic"
+			loading="lazy"
+			allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+			allowfullscreen
+			class="size-full"
+		></iframe>
+	</div>
+	<figcaption>Sound test đã edit trên YouTube.</figcaption>
+</figure>
+
+Các video sound test khác:
+
+<figure>
+	<video
+		controls
+		playsinline
+		preload="metadata"
+		class="mx-auto rounded-lg border"
+	>
+		<source
+			src={`${import.meta.env.BASE_URL}static/studious-cat-rf-acrylic/sound-test-realforce-r1.mp4`}
+			type="video/mp4"
+		/>
+		Trình duyệt của bạn không hỗ trợ video HTML5.
+	</video>
+	<figcaption>Sound test Realforce R1 | dome 45g OEM | unsilenced</figcaption>
+</figure>
+
+<figure>
+	<video
+		controls
+		playsinline
+		preload="metadata"
+		class="mx-auto rounded-lg border"
+	>
+		<source
+			src={`${import.meta.env.BASE_URL}static/studious-cat-rf-acrylic/sound-test-realforce-r2-silenced.mp4`}
+			type="video/mp4"
+		/>
+		Trình duyệt của bạn không hỗ trợ video HTML5.
+	</video>
+	<figcaption>Sound test Realforce R2 | dome 30G OEM | silenced</figcaption>
+</figure>
+
+## 6. Chi phí
+
+<DataTable
+	headers={['Hạng mục', 'Giá']}
+	rows={[
+		['Case acrylic CNC', '4.300.000đ'],
+		['Bottom nhôm CNC', '~800.000đ']
+	]}
+	align={['left', 'right']}
+/>
+
+Giá trên chưa gồm ốc vít, trụ ren ốc đồng và DTB.
